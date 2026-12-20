@@ -10,6 +10,18 @@ A free, open-source Windows tool that reads an iPhone over USB and builds an evi
 
 ---
 
+## لقطات الشاشة · Screenshots
+
+> اللقطات من **الإصدار 8** (قيد التطوير)، وفيه المعالج الذكي وسجل الفحوصات وواجهة ثنائية اللغة. الشيفرة المنشورة حاليًا في هذا المستودع هي **الإصدار 4**.
+>
+> Screenshots are from **version 8** (in development). The source currently published here is **version 4**.
+
+| لوحة التحكم (عربي) | أثناء الفحص |
+|---|---|
+| ![Dashboard - Arabic](screenshots/dashboard-ar.png) | ![Scanning](screenshots/scanning-en.png) |
+| **المعالج الذكي: الحكم وخطوة الإصلاح التالية** | **سجل الفحوصات ومؤشر الصحة** |
+| ![Smart Wizard](screenshots/wizard-en.png) | ![Scan history](screenshots/history-en.png) |
+
 ## المميزات
 
 - **رصد تلقائي**: يبدأ الفحص عند توصيل الآيفون وفتح قفله، ويجمع الأدلة لمدة 180 ثانية.
