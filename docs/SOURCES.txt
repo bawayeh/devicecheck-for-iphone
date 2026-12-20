@@ -1,0 +1,34 @@
+المراجع — تمت مراجعتها في 11 ديسمبر 2026
+
+المكتبة المستخدمة: pymobiledevice3 11.75.0، للقراءة عبر usbmux/lockdown وdiagnostics_relay وos_trace/AFC وRestart.
+https://github.com/doronz88/pymobiledevice3
+https://pypi.org/project/pymobiledevice3/11.75.0/
+https://github.com/doronz88/pymobiledevice3/blob/master/pymobiledevice3/services/diagnostics.py
+https://github.com/doronz88/pymobiledevice3/blob/master/pymobiledevice3/services/os_trace.py
+https://github.com/doronz88/pymobiledevice3/blob/master/pymobiledevice3/services/afc.py
+https://github.com/doronz88/pymobiledevice3/blob/master/docs/installation.md
+لم تُوجد في التكامل المستخدم واجهة موثقة لتشغيل قياس هوائي NFC أو اختبارات Face ID والصورة المعتمدة أو فحص كهربائي لكل قطعة عبر USB.
+
+Apple — فحوص العتاد الرسمية:
+https://support.apple.com/en-us/101965
+Apple — NFC في الاختصارات:
+https://support.apple.com/guide/shortcuts/setting-triggers-apde31e9638b/ios
+Apple — الدفع اللاتلامسي والمصادقة بـFace ID أو رمز القفل:
+https://support.apple.com/guide/iphone/use-apple-pay-for-contactless-payments-iphbd4cf42b4/ios
+Apple — الكاميرا وFace ID وإنهاء الإصلاح:
+https://support.apple.com/en-us/102514
+https://support.apple.com/en-us/118243
+https://support.apple.com/en-us/120567
+https://support.apple.com/en-us/120579
+
+NXP — مرجع عام لمعنى TXLDO في متحكمات NFC:
+https://www.nxp.com/docs/en/data-sheet/PN7160_PN7161.pdf
+يعرض TXLDO كمنظم لتغذية الإرسال وحماية التيار في طرازات موثقة. هذا مرجع لفهم المصطلح؛ لا يثبت أن شريحة PN7160/PN7161 أو PN722X هي المركبة في آيفون المستخدم.
+مرجع NXP PN722X UM11810 المتاح عبر نسخة أرشيفية يذكر STATUS_PMU_TXLDO_OVERCURRENT والرمز 0xE3:
+https://manuals.plus/m/2a97bed544a7ff06dc777269f8ef9739fc6b55651f31e7935b2da44b5bf8025f
+لا يعيّن البرنامج معنى 0xE3 وحده لكل موديل؛ يعتمد تصنيف overcurrent على عبارة TxLDO OverCurrent الصريحة في سجل الهاتف. لا يعدّل إعدادات الشريحة أو حماياتها.
+
+Apple — تعريفات رموز IOKit العامة:
+https://github.com/apple-oss-distributions/xnu/blob/main/iokit/IOKit/IOReturn.h
+
+التصنيف المحلي قواعد استدلالية وليس خوارزمية تشخيص معتمدة من Apple. لا توجد معايرة إحصائية لدقتها على مجموعة أجهزة معروفة الأعطال. تُعرض الرسائل وتغطية الفحص والاختبارات غير المنفذة دون ادعاء إصلاح أو تحديد قطعة مؤكد.
