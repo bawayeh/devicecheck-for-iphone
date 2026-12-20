@@ -1,12 +1,12 @@
-# iPhone Hardware & NFC Check
+# DeviceCheck for iPhone
 
-**فحص عتاد الآيفون و NFC**
+**أداة فحص العتاد و NFC، تعمل مع iPhone**
 
 أداة مجانية ومفتوحة المصدر لنظام **Windows 10/11 x64**. توصّل الآيفون بكابل USB، فتجمع الأداة تلقائيًا بيانات الجهاز وسجلاته وتعرض جدولًا واضحًا لحالة العتاد: NFC، والكاميرا الأمامية والخلفية، وFace ID/TrueDepth، وWi-Fi، وBluetooth، والمودم، وGPS، والصوت، والشاشة، والحساسات، والبطارية، والتخزين، والشحن. لا تحتاج إدخال أي نتيجة يدويًا.
 
 A free, open-source Windows tool that reads an iPhone over USB and builds an evidence-based hardware report (NFC, cameras, Face ID/TrueDepth, radios, battery, storage…) from the phone's own diagnostics and system logs. No jailbreak, no data wipe.
 
-> الإصدار الحالي: **4** · مبني على مكتبة [pymobiledevice3](https://github.com/doronz88/pymobiledevice3) · الترخيص: **GPL-3.0**
+> الاسم السابق: iPhone Hardware & NFC Check · الإصدار الحالي: **4** · مبني على مكتبة [pymobiledevice3](https://github.com/doronz88/pymobiledevice3) · الترخيص: **GPL-3.0**
 
 ---
 
@@ -87,7 +87,11 @@ python -m unittest discover -s . -p "test_*.py" -v
 
 ## الترخيص
 
-[GPL-3.0](LICENSE.txt). الأداة مستقلة وغير تابعة لشركة Apple، و«iPhone» علامة تجارية لـ Apple Inc.
+[GPL-3.0](LICENSE.txt).
+
+الأداة مستقلة، وغير تابعة لشركة Apple ولا معتمدة أو مدعومة منها. iPhone وiOS وFace ID علامات تجارية لشركة Apple Inc. مسجلة في الولايات المتحدة ودول أخرى، وتُذكر هنا فقط لبيان التوافق.
+
+This project is not affiliated with, endorsed or sponsored by Apple Inc. iPhone, iOS and Face ID are trademarks of Apple Inc., registered in the U.S. and other countries, used here only to describe compatibility.
 
 ---
 
